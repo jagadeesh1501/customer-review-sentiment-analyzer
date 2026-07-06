@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+.venv/
+env/
+
+.ipynb_checkpoints/
+
+.streamlit/
+
+.DS_Store
